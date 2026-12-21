@@ -61,7 +61,7 @@ Not public domain: Bhikkhu Bodhi's Nikaya translations
 (d. 1979), Burton Watson (1993), most modern Mahayana
 translations.
 
-**THE RULINGS ROBERT OWES.** (i) **Corpus scope** — there is
+**THE RULINGS — DECIDED Dec 20, 2026 (record in §7).** (i) **Corpus scope** — there is
 no honest way to rule a single base before ruling what the
 book *is*. Recommendation: found the project on the **Pali
 Nikayas** (the earliest stratum, the PD base is deep), with
@@ -107,3 +107,25 @@ covers the canon, and the dossier does not pretend otherwise.
 ## 6. The grouping this book lives in — The baskets and the vehicles
 
 The sutras' grouping is threefold: the baskets (Vinaya / Sutta / Abhidhamma), the vehicles (Theravada's Pali canon; Mahayana's added sutra literature ranked by the three turnings), and the parallel canons (the Chinese Agamas mirroring the Nikayas). Full treatment: `docs/GROUPINGS.md` in the bible2 repo, Part II.
+
+## 7. DECISIONS — adopted Dec 20, 2026 (Robert's ruling)
+
+Robert, Dec 20, 2026 (~20:40 EST), superseding his 20:07
+hold on implementation: "please implement at your
+recommendation and discretion." The recommendations of §§3
+and 5 are therefore adopted as recorded below. **Scope
+boundary, unchanged: adopting these parameters does NOT start
+generation.** The production runs remain under Robert's hold
+until he lifts it for this program.
+
+- **Corpus scope — DECIDED: the project is founded on the
+  Pali Nikayas.** The Mahayana shelf is staged as a named
+  second volume, not merged into the first.
+- **Translation base — DECIDED: the Pali Text Society
+  generation** (T. W. and C. A. F. Rhys Davids, Woodward,
+  Oldenberg, and their peers), volume by volume — no single
+  translator covers the canon, and the record does not pretend
+  otherwise.
+- Still open (not decided): the Agama parallels as per-unit
+  §4 witnesses (recommended); the release naming for a
+  multi-volume project.

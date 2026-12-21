@@ -32,7 +32,7 @@ generation follows bible4's rule. Fidelity firewall throughout:
 base-text quotations and §3 rewrites keep their disciplined
 form; intensification lives in framing and commentary only.
 
-## Rulings Robert owes (detail in ORIGINS.md §3 and §5)
+## Rulings — DECIDED Dec 20, 2026 (full record in ORIGINS.md §7)
 
-- Corpus scope — Pali Nikayas first (recommended), Mahayana shelf as named second volume
-- Translation base within scope — the Pali Text Society generation, volume by volume
+- Scope: **founded on the Pali Nikayas**; Mahayana shelf = named volume two
+- Base: **the Pali Text Society generation**, volume by volume
