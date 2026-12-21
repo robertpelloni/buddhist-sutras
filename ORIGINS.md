@@ -103,3 +103,7 @@ covers the canon, and the dossier does not pretend otherwise.
   are §4 witnesses per unit (recommendation: yes — they are
   this corpus's parallel recensions, the Dhammapada precedent
   at scale).
+
+## 6. The grouping this book lives in — The baskets and the vehicles
+
+The sutras' grouping is threefold: the baskets (Vinaya / Sutta / Abhidhamma), the vehicles (Theravada's Pali canon; Mahayana's added sutra literature ranked by the three turnings), and the parallel canons (the Chinese Agamas mirroring the Nikayas). Full treatment: `docs/GROUPINGS.md` in the bible2 repo, Part II.
